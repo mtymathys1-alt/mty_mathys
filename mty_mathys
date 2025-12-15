@@ -1,0 +1,60 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "MTY_HUB",
+   Icon = 0,
+   LoadingTitle = "Rayfield Interface Suite",
+   LoadingSubtitle = "by mty_mathys",
+   ShowText = "Rayfield",
+   Theme = "Default",
+   ToggleUIKeybind = "K",
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false,
+
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil,
+      FileName = "Big Hub"
+   },
+
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+
+   -- 🔐 KEY SYSTEM ACTIVÉ
+   KeySystem = true,
+   KeySettings = {
+      Title = "MTY HUB KEY",
+      Subtitle = "Enter the key",
+      Note = "Key required to access the hub",
+      FileName = "MTY_KEY",
+      SaveKey = true,
+      GrabKeyFromSite = false,
+      Key = {"MTY_MATHYS"} -- ✅ TA CLÉ
+   }
+})
+
+local Tab = Window:CreateTab("muscle legends", 4483362458)
+
+-- Bouton Luna Hub
+Tab:CreateButton({
+   Name = "luna hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Hva72bk0a140/Luna-Hub-Script/refs/heads/main/Loader"))()
+      task.wait(0.3)
+      Rayfield:Destroy()
+   end
+})
+
+-- 🔥 Nouveau bouton Speed Hub X
+Tab:CreateButton({
+   Name = "Speed Hub X",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+      task.wait(0.3)
+      Rayfield:Destroy()
+   end
+})
